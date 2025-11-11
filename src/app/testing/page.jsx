@@ -71,7 +71,7 @@ async function getPrediction(curhatan) {
 // pahit -3
 // umami - 4
 // pedas - 5
-// sepat - 6
+// sepat -  6
 // lemak - 7
 // protein - 8
 // fat - 9

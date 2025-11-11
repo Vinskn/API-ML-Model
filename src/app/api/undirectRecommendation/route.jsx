@@ -31,6 +31,7 @@ export async function POST(request) {
         Contoh:
         "Aku mau makanan pedas dan gurih" → [0,0,0,0,0,1,0,-1,-1,-1,-1,-1,0]
         "Aku mau yang manis, asam, dan tinggi protein" → [1,1,0,0,0,0,0,-1,1,-1,-1,-1,1]
+        "Aku mau makanan yang sangat pedas dan sedikit asam" → [0,0.2,0,0,0,1,0,0,-1,1,-1,-1,-1,0 ]
     `;
 
     const input = { prompt: definePrompt, max_completion_tokens: 100, };
